@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <script>
+        try {
+            if (localStorage.getItem("parham-portfolio-language") === "fa") {
+                document.documentElement.lang = "fa";
+                document.documentElement.dir = "rtl";
+            }
+        } catch (_) { /* Language storage may be unavailable. */ }
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080a07">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/fonts-local.css">
+    <link rel="stylesheet" href="assets/css/projects.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+    <link rel="stylesheet" href="assets/css/typography-fa.css">
+    <meta name="description" content="Explore this web development project by Parham Yeganeh.">
+    <title>Project Details | Parham Yeganeh</title>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/projects-data.js" defer></script>
+    <script src="assets/js/i18n.js" defer></script>
+    <script src="assets/js/project-details.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#project-detail-content">Skip to project details</a>
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" id="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html#home" aria-label="Parham Yeganeh — Home">
+                <span class="brand-mark" aria-hidden="true">
+                    <span class="brand-mark__p">P</span><span class="brand-mark__y">Y</span>
+                </span>
+                <span class="brand-content">
+                    <strong>PARHAM <span>YEGANEH</span></strong>
+                    <small>FULL-STACK WEB DEVELOPER</small>
+                </span>
+            </a>
+
+            <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+                <a class="nav-link" href="index.html#home">
+                    <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-home"></use></svg>
+                    <span>Home</span>
+                </a>
+                <a class="nav-link is-active" href="projects.html" aria-current="page">
+                    <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-grid"></use></svg>
+                    <span>Projects</span>
+                </a>
+                <a class="nav-link" href="contact.html" aria-label="Open Contact page">
+                    <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"></use></svg>
+                    <span>Contact</span>
+                </a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="language-switcher">
+                    <button class="language-toggle" id="language-toggle" type="button" aria-label="Choose website language" aria-expanded="false" aria-haspopup="true" aria-controls="language-menu">
+                        <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-globe"></use></svg>
+                        <span data-language-code>EN</span>
+                        <svg class="ui-icon chevron-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron-down"></use></svg>
+                    </button>
+                    <div class="language-menu" id="language-menu" hidden>
+                        <div class="language-current">
+                            <span>English</span>
+                            <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>
+                        </div>
+                        <button class="language-option" type="button" disabled aria-disabled="true">
+                            <span lang="fa">فارسی</span>
+                            <small>Coming soon</small>
+                        </button>
+                    </div>
+                </div>
+
+                <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- ================= END HEADER ================= -->
+    <main class="project-detail-page" id="project-detail-content">
+        <div class="project-detail-container" data-project-detail>
+            <div class="project-loading"><span class="project-loading__spinner"></span><p>Loading project details...</p></div>
+        </div>
+    </main>
+    <dialog class="project-lightbox" data-lightbox aria-label="Project image viewer">
+        <button class="project-lightbox__close" type="button" data-lightbox-close aria-label="Close image viewer"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-close"></use></svg></button>
+        <img alt="" data-lightbox-image hidden>
+        <p data-lightbox-caption></p>
+    </dialog>
+    <footer class="site-footer">
+    <div class="site-footer-inner">
+        <a class="site-footer-brand" href="index.html#home" aria-label="Back to Parham Yeganeh home">
+            <span class="site-footer-mark" aria-hidden="true">PY<span>.</span></span>
+            <span><strong>PARHAM YEGANEH</strong><small>FULL-STACK WEB DEVELOPER</small></span>
+        </a>
+        <p class="site-footer-copy">Designing and building responsive digital experiences.</p>
+        <div class="site-footer-links" aria-label="Social profiles">
+            <a href="https://github.com/ParhamYeganeh" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-github"></use></svg></a>
+            <a href="https://instagram.com/iparhamyeganeh" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-instagram"></use></svg></a>
+            <a href="https://t.me/MAKAVELIOW" target="_blank" rel="noopener noreferrer" aria-label="Telegram profile"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-telegram"></use></svg></a>
+        </div>
+        <span class="site-footer-copyright">© <span data-current-year></span> PARHAM YEGANEH</span>
+    </div>
+</footer>
+    <script>document.querySelectorAll("[data-current-year]").forEach(el => { el.textContent = new Date().getFullYear(); });</script>
+</body>
+</html>

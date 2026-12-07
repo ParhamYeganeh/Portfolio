@@ -1,0 +1,58 @@
+/* =========================================================
+   LOCAL FONTS — preserve the original English type system
+   Expected files are documented in assets/fonts/README-FA.md
+========================================================= */
+
+@font-face {
+    font-family: "Fredoka";
+    src: url("../fonts/fredoka/Fredoka-Variable.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 300 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Bungee";
+    src: url("../fonts/bungee/Bungee-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("../fonts/vazirmatn/Vazirmatn-Variable.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+:root {
+    --font: "Fredoka", Arial, sans-serif;
+    --font-display: "Fredoka", Arial, sans-serif;
+    --font-mark: "Bungee", "Fredoka", Arial, sans-serif;
+    --font-primary: var(--font);
+    --font-heading: var(--font-mark);
+}
+
+/* Persian uses Vazirmatn; Latin brand/technology names remain LTR. */
+html[lang="fa"] {
+    --font: "Vazirmatn", Tahoma, "Segoe UI", Arial, sans-serif;
+    --font-display: "Vazirmatn", Tahoma, "Segoe UI", Arial, sans-serif;
+    --font-primary: var(--font);
+    --font-heading: var(--font-display);
+}
+
+html[lang="fa"] body,
+html[lang="fa"] button,
+html[lang="fa"] input,
+html[lang="fa"] textarea,
+html[lang="fa"] select {
+    font-family: var(--font);
+}
+
+/* Keep the PY wordmark style in Latin in both languages. */
+.brand-mark,
+.site-footer-mark {
+    font-family: "Bungee", "Fredoka", Arial, sans-serif;
+}

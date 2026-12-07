@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <script>
+        try {
+            if (localStorage.getItem("parham-portfolio-language") === "fa") {
+                document.documentElement.lang = "fa";
+                document.documentElement.dir = "rtl";
+            }
+        } catch (_) { /* Language storage may be unavailable. */ }
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Parham Yeganeh — Full-Stack Web Developer. Building modern websites and digital experiences.">
+    <meta name="theme-color" content="#080a07">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+    <title>Parham Yeganeh | Full-Stack Web Developer</title>
+
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/fonts-local.css">
+    <link rel="stylesheet" href="assets/css/projects.css">
+    <link rel="stylesheet" href="assets/css/contact.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+    <link rel="stylesheet" href="assets/css/typography-fa.css">
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/projects-data.js" defer></script>
+    <script src="assets/js/i18n.js" defer></script>
+    <script src="assets/js/featured-projects.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" id="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#home" aria-label="Parham Yeganeh — Home">
+                <span class="brand-mark" aria-hidden="true">
+                    <span class="brand-mark__p">P</span><span class="brand-mark__y">Y</span>
+                </span>
+                <span class="brand-content">
+                    <strong>PARHAM <span>YEGANEH</span></strong>
+                    <small>FULL-STACK WEB DEVELOPER</small>
+                </span>
+            </a>
+
+            <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+                <a class="nav-link is-active" href="#home" aria-current="page">
+                    <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-home"></use></svg>
+                    <span>Home</span>
+                </a>
+                <a class="nav-link" href="projects.html">
+                    <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-grid"></use></svg>
+                    <span>Projects</span>
+                </a>
+                <a class="nav-link" href="contact.html" aria-label="Open Contact page">
+                    <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"></use></svg>
+                    <span>Contact</span>
+                </a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="language-switcher">
+                    <button class="language-toggle" id="language-toggle" type="button" aria-label="Choose website language" aria-expanded="false" aria-haspopup="true" aria-controls="language-menu">
+                        <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-globe"></use></svg>
+                        <span data-language-code>EN</span>
+                        <svg class="ui-icon chevron-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron-down"></use></svg>
+                    </button>
+                    <div class="language-menu" id="language-menu" hidden>
+                        <div class="language-current">
+                            <span>English</span>
+                            <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>
+                        </div>
+                        <button class="language-option" type="button" disabled aria-disabled="true">
+                            <span lang="fa">فارسی</span>
+                            <small>Coming soon</small>
+                        </button>
+                    </div>
+                </div>
+
+                <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- ================= END HEADER ================= -->
+
+    <main id="main-content">
+        <section class="hero-section" id="home" aria-labelledby="hero-title">
+            <div class="hero-backdrop-glow hero-backdrop-glow--top" aria-hidden="true"></div>
+            <div class="hero-backdrop-glow hero-backdrop-glow--bottom" aria-hidden="true"></div>
+            <div class="hero-noise" aria-hidden="true"></div>
+
+            <div class="hero-container">
+                <!-- Intro / left column -->
+                <div class="hero-content">
+                    <div class="hero-eyebrow">
+                        <span class="eyebrow-line" aria-hidden="true"></span>
+                        <span>FULL-STACK WEB DEVELOPER</span>
+                        <span class="eyebrow-dot" aria-hidden="true"></span>
+                    </div>
+
+                    <h1 class="hero-title" id="hero-title">
+                        <span class="hero-title-line">Building <em>Digital</em></span>
+                        <span class="hero-title-line">Experiences That</span>
+                        <span class="hero-title-line">Make an <em class="impact-word">Impact.</em></span>
+                    </h1>
+
+                    <p class="hero-description">
+                        I create modern, responsive websites and full-stack applications,
+                        combining intuitive frontend experiences with reliable backend functionality.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="hero-btn hero-btn-primary" href="projects.html">
+                            <span>Explore My Work</span>
+                            <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-up-right"></use></svg>
+                        </a>
+                        <a class="hero-btn hero-btn-secondary" href="contact.html">
+                            <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"></use></svg>
+                            <span>Let's Connect</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-tech-stack" aria-label="Technologies and tools">
+                        <div class="tech-heading">
+                            <span>MY TOOLKIT</span>
+                            <span class="tech-heading-line" aria-hidden="true"></span>
+                        </div>
+                        <ul class="tech-list">
+                            <li class="tech-item" aria-label="HTML5">
+                                <svg class="ui-icon tech-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-html5"></use></svg>
+                                <span>HTML5</span>
+                            </li>
+                            <li class="tech-item" aria-label="CSS3">
+                                <svg class="ui-icon tech-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-css3"></use></svg>
+                                <span>CSS3</span>
+                            </li>
+                            <li class="tech-item" aria-label="JavaScript">
+                                <svg class="ui-icon tech-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-js"></use></svg>
+                                <span>JavaScript</span>
+                            </li>
+                            <li class="tech-item" aria-label="React">
+                                <svg class="ui-icon tech-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-react"></use></svg>
+                                <span>React</span>
+                            </li>
+                            <li class="tech-item" aria-label="Node.js">
+                                <svg class="ui-icon tech-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-node"></use></svg>
+                                <span>Node.js</span>
+                            </li>
+                            <li class="tech-item" aria-label="Git">
+                                <svg class="ui-icon tech-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-git"></use></svg>
+                                <span>Git</span>
+                            </li>
+                            <li class="tech-item" aria-label="GitHub">
+                                <svg class="ui-icon tech-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-github"></use></svg>
+                                <span>GitHub</span>
+                            </li>
+                            <li class="tech-item" aria-label="Bootstrap">
+                                <svg class="ui-icon tech-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-bootstrap"></use></svg>
+                                <span>Bootstrap</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Portrait / right column -->
+                <div class="hero-visual" aria-label="Portrait of Parham Yeganeh">
+                    <div class="visual-grid" aria-hidden="true"></div>
+                    <div class="visual-halo" aria-hidden="true"></div>
+                    <div class="visual-orbit visual-orbit--one" aria-hidden="true"></div>
+                    <div class="visual-orbit visual-orbit--two" aria-hidden="true"></div>
+                    <div class="visual-py-mark" aria-hidden="true">PY<span>.</span></div>
+                    <div class="portrait-frame" aria-hidden="true"></div>
+
+                    <div class="portrait-clip">
+                        <img
+                            class="hero-portrait"
+                            src="assets/images/profile/hero-portrait-crop.webp"
+                            alt="Black and white upper-body portrait of Parham Yeganeh"
+                            width="995"
+                            height="900"
+                            fetchpriority="high"
+                            decoding="async"
+                        >
+                    </div>
+
+                    <div class="portrait-fallback" id="portrait-fallback" hidden>
+                        <span class="fallback-monogram">PY<span>.</span></span>
+                        <strong>PORTRAIT NOT FOUND</strong>
+                        <small>Check assets/images/profile/hero-portrait-crop.webp</small>
+                    </div>
+
+                    <div class="floating-card code-card">
+                        <span class="floating-icon" aria-hidden="true">
+                            <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-code"></use></svg>
+                        </span>
+                        <span class="floating-card-copy">
+                            <strong>Clean Code</strong>
+                            <small>Built with purpose</small>
+                        </span>
+                        <span class="card-status-dot" aria-hidden="true"></span>
+                    </div>
+
+                    <div class="floating-card development-card">
+                        <span class="development-label">DEVELOPMENT</span>
+                        <strong>Frontend <b>+</b> Backend</strong>
+                        <span class="development-meter"><i></i></span>
+                    </div>
+
+                    <div class="visual-spark visual-spark--one" aria-hidden="true"></div>
+                    <div class="visual-spark visual-spark--two" aria-hidden="true"></div>
+                    <div class="visual-spark visual-spark--three" aria-hidden="true"></div>
+                </div>
+            </div>
+
+            <div class="hero-scroll-cue" aria-hidden="true">
+                <span></span>
+                <svg class="ui-icon scroll-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-down"></use></svg>
+                <strong>SCROLL TO EXPLORE</strong>
+                <span></span>
+            </div>
+        </section>
+
+<!-- =========================================
+     SKILLS SECTION
+========================================== -->
+<section class="skills-section" id="skills" aria-labelledby="skills-title">
+    <div class="skills-glow skills-glow-one" aria-hidden="true"></div>
+    <div class="skills-glow skills-glow-two" aria-hidden="true"></div>
+
+    <div class="skills-container">
+        <header class="skills-heading">
+            <div class="skills-eyebrow">
+                <span class="skills-eyebrow-line" aria-hidden="true"></span>
+                <span>WHAT I WORK WITH</span>
+                <span class="skills-eyebrow-dot" aria-hidden="true"></span>
+            </div>
+            <h2 class="skills-title" id="skills-title">Skills &amp; <span>Technologies.</span></h2>
+            <p class="skills-description">
+                The technologies and tools I use to build modern, responsive and complete web applications.
+            </p>
+        </header>
+
+        <div class="skills-grid">
+            <article class="skill-category-card frontend-card">
+                <div class="skill-card-header">
+                    <div class="skill-category-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-code"></use></svg></div>
+                    <span class="skill-category-index">01 / FRONTEND</span>
+                </div>
+                <h3>Frontend Development</h3>
+                <p class="skill-category-description">Creating responsive interfaces and engaging user experiences.</p>
+                <div class="skill-items">
+                    <a class="skill-item" href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer" aria-label="HTML5 documentation, opens in a new tab" title="HTML5 Documentation">
+                        <span class="skill-brand-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-html5"></use></svg></span>
+                        <span class="skill-item-content"><strong>HTML5</strong><small>Semantic Structure</small></span>
+                        <svg class="ui-icon skill-item-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+                    </a>
+                    <a class="skill-item" href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer" aria-label="CSS3 documentation, opens in a new tab" title="CSS3 Documentation">
+                        <span class="skill-brand-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-css3"></use></svg></span>
+                        <span class="skill-item-content"><strong>CSS3</strong><small>Styling &amp; Responsive Design</small></span>
+                        <svg class="ui-icon skill-item-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+                    </a>
+                    <a class="skill-item" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" aria-label="JavaScript documentation, opens in a new tab" title="JavaScript Documentation">
+                        <span class="skill-brand-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-js"></use></svg></span>
+                        <span class="skill-item-content"><strong>JavaScript</strong><small>Interactive Development</small></span>
+                        <svg class="ui-icon skill-item-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+                    </a>
+                    <a class="skill-item" href="https://react.dev/learn" target="_blank" rel="noopener noreferrer" aria-label="React documentation, opens in a new tab" title="React Documentation">
+                        <span class="skill-brand-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-react"></use></svg></span>
+                        <span class="skill-item-content"><strong>React</strong><small>Component-Based UI</small></span>
+                        <svg class="ui-icon skill-item-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+                    </a>
+                    <a class="skill-item" href="https://getbootstrap.com/docs/5.3/getting-started/introduction/" target="_blank" rel="noopener noreferrer" aria-label="Bootstrap documentation, opens in a new tab" title="Bootstrap Documentation">
+                        <span class="skill-brand-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-bootstrap"></use></svg></span>
+                        <span class="skill-item-content"><strong>Bootstrap</strong><small>Responsive UI Toolkit</small></span>
+                        <svg class="ui-icon skill-item-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+                    </a>
+                </div>
+                <div class="skill-card-footer"><span>USER INTERFACE</span><span class="skill-footer-line" aria-hidden="true"></span></div>
+            </article>
+
+            <article class="skill-category-card backend-card">
+                <div class="skill-card-header">
+                    <div class="skill-category-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-server"></use></svg></div>
+                    <span class="skill-category-index">02 / BACKEND</span>
+                </div>
+                <h3>Backend Development</h3>
+                <p class="skill-category-description">Building server-side functionality and application logic.</p>
+                <div class="skill-items">
+                    <a class="skill-item backend-featured" href="https://nodejs.org/en/learn" target="_blank" rel="noopener noreferrer" aria-label="Node.js documentation, opens in a new tab" title="Node.js Documentation">
+                        <span class="skill-brand-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-node"></use></svg></span>
+                        <span class="skill-item-content"><strong>Node.js</strong><small>Server-Side JavaScript</small></span>
+                        <svg class="ui-icon skill-item-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+                    </a>
+                </div>
+                <div class="backend-visual">
+                    <div class="backend-visual-top"><span>BACKEND WORKFLOW</span><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-terminal"></use></svg></div>
+                    <div class="backend-flow"><span>Frontend</span><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-right"></use></svg><span>Node.js</span></div>
+                    <div class="backend-flow-caption">Connecting interfaces with server-side logic.</div>
+                </div>
+                <div class="skill-card-footer"><span>SERVER SIDE</span><span class="skill-footer-line" aria-hidden="true"></span></div>
+            </article>
+
+            <article class="skill-category-card tools-card">
+                <div class="skill-card-header">
+                    <div class="skill-category-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-tools"></use></svg></div>
+                    <span class="skill-category-index">03 / TOOLS</span>
+                </div>
+                <h3>Development Tools</h3>
+                <p class="skill-category-description">Tools I use to manage code and development workflows.</p>
+                <div class="skill-items">
+                    <a class="skill-item" href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer" aria-label="Git documentation, opens in a new tab" title="Git Documentation">
+                        <span class="skill-brand-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-git"></use></svg></span>
+                        <span class="skill-item-content"><strong>Git</strong><small>Version Control</small></span>
+                        <svg class="ui-icon skill-item-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+                    </a>
+                    <a class="skill-item" href="https://docs.github.com/en/get-started" target="_blank" rel="noopener noreferrer" aria-label="GitHub documentation, opens in a new tab" title="GitHub Documentation">
+                        <span class="skill-brand-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-github"></use></svg></span>
+                        <span class="skill-item-content"><strong>GitHub</strong><small>Code Hosting &amp; Repositories</small></span>
+                        <svg class="ui-icon skill-item-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+                    </a>
+                </div>
+                <div class="tools-decoration" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="skill-card-footer"><span>DEVELOPMENT WORKFLOW</span><span class="skill-footer-line" aria-hidden="true"></span></div>
+            </article>
+        </div>
+
+        <div class="skills-bottom-line">
+            <span>BUILD. CREATE. DEVELOP.</span>
+            <span class="skills-bottom-line-track" aria-hidden="true"></span>
+            <span>PY.</span>
+        </div>
+    </div>
+</section>
+<!-- END SKILLS SECTION -->
+
+<!-- =========================================
+     ABOUT ME — NEON PROFILE SECTION
+========================================== -->
+<section class="about-pro-section" id="about" aria-labelledby="about-pro-title">
+    <div class="about-pro-bg-glow about-pro-bg-glow-one" aria-hidden="true"></div>
+    <div class="about-pro-bg-glow about-pro-bg-glow-two" aria-hidden="true"></div>
+
+    <div class="about-pro-container">
+        <div class="about-pro-visual" aria-label="Profile portrait of Parham Yeganeh">
+            <div class="about-pro-grid" aria-hidden="true"></div>
+            <div class="about-pro-light" aria-hidden="true"></div>
+            <div class="about-pro-watermark" aria-hidden="true">PY<span>.</span></div>
+            <div class="about-pro-frame" aria-hidden="true"></div>
+
+            <div class="about-pro-photo-clip">
+                <img
+                    src="assets/images/profile/about-portrait.webp"
+                    alt="Black and white portrait of Parham Yeganeh wearing a black jacket"
+                    class="about-pro-portrait"
+                    width="1199"
+                    height="1273"
+                    loading="lazy"
+                    decoding="async"
+                >
+            </div>
+
+            <span class="about-pro-dot about-pro-dot-one" aria-hidden="true"></span>
+            <span class="about-pro-dot about-pro-dot-two" aria-hidden="true"></span>
+            <span class="about-pro-dot about-pro-dot-three" aria-hidden="true"></span>
+
+            <div class="about-pro-stay-card">
+                <span class="about-pro-stay-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-target"></use></svg></span>
+                <span class="about-pro-stay-content"><strong>Stay Consistent</strong><span>Discipline drives growth</span></span>
+                <span class="about-pro-card-dot" aria-hidden="true"></span>
+            </div>
+
+            <div class="about-pro-name-card">
+                <strong>PARHAM YEGANEH</strong>
+                <span>FULL-STACK WEB DEVELOPER</span>
+                <div class="about-pro-progress" aria-hidden="true"><span></span></div>
+            </div>
+
+            <div class="about-pro-visual-caption" aria-hidden="true">
+                <span class="about-pro-caption-dot"></span>
+                <span>PERSONAL PROFILE</span>
+                <span class="about-pro-caption-line"></span>
+                <strong>PY / 01</strong>
+            </div>
+        </div>
+
+        <div class="about-pro-content">
+            <div class="about-pro-eyebrow">
+                <span class="about-pro-eyebrow-line" aria-hidden="true"></span>
+                <span>GET TO KNOW ME</span>
+                <span class="about-pro-eyebrow-dot" aria-hidden="true"></span>
+            </div>
+
+            <h2 class="about-pro-title" id="about-pro-title">A Little About<br><span>My Journey.</span></h2>
+
+            <p class="about-pro-intro">
+                Hi, I'm <strong>Parham Yeganeh</strong>, a Full-Stack Web Developer focused on building complete, modern and responsive websites.
+            </p>
+
+            <div class="about-pro-description">
+                <p>I work across both frontend and backend development, using modern web technologies and Node.js to transform ideas into functional digital experiences.</p>
+                <p>I also hold an <strong>Associate Degree in Physical Education</strong>. My background in sports has shaped my mindset through discipline, consistency, patience and continuous improvement.</p>
+                <p>I bring these values into my development journey, approaching every project with dedication, attention to detail and a commitment to growth.</p>
+            </div>
+
+            <div class="about-pro-info-grid">
+                <article class="about-pro-info-card">
+                    <span class="about-pro-info-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-graduation"></use></svg></span>
+                    <span class="about-pro-info-content"><span>EDUCATION</span><strong>Associate Degree</strong><small>Physical Education</small></span>
+                </article>
+                <article class="about-pro-info-card">
+                    <span class="about-pro-info-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-code"></use></svg></span>
+                    <span class="about-pro-info-content"><span>MY FOCUS</span><strong>Full-Stack Development</strong><small>Frontend &amp; Backend · Node.js</small></span>
+                </article>
+            </div>
+
+            <div class="about-pro-values">
+                <div class="about-pro-values-heading"><span>WHAT DRIVES ME</span><span class="about-pro-values-line" aria-hidden="true"></span></div>
+                <div class="about-pro-values-list">
+                    <span><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>Discipline</span>
+                    <span><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>Consistency</span>
+                    <span><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>Growth</span>
+                </div>
+            </div>
+
+            <div class="about-pro-footer">
+                <a href="contact.html" class="about-pro-cta"><span>Let's Talk</span><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg></a>
+                <span class="about-pro-footer-line" aria-hidden="true"></span>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- END ABOUT ME SECTION -->
+
+<!-- =========================================
+     FEATURED PROJECTS
+========================================== -->
+<section class="featured-projects-section" id="featured-projects" aria-labelledby="featured-projects-title">
+    <div class="featured-projects-container">
+        <div class="featured-projects-heading">
+            <div>
+                <div class="section-eyebrow"><span aria-hidden="true"></span>A SELECTION OF MY WORK</div>
+                <h2 id="featured-projects-title">Featured <span>Projects.</span></h2>
+                <p>A few selected projects that showcase my approach to web design and development.</p>
+            </div>
+            <a class="featured-projects-all-link" href="projects.html">
+                View All Projects <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+            </a>
+        </div>
+        <div class="featured-projects-grid" data-featured-projects aria-live="polite"></div>
+        <div class="featured-projects-bottom">
+            <span>MORE IDEAS. MORE EXPERIENCES. MORE TO BUILD.</span>
+            <a href="projects.html">EXPLORE THE FULL COLLECTION <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-right"></use></svg></a>
+        </div>
+    </div>
+</section>
+<!-- END FEATURED PROJECTS -->
+
+
+<!-- =========================================
+     CONTACT SECTION — HOME PAGE
+     The full dedicated page remains contact.html
+========================================== -->
+<section class="contact-page home-contact-section" id="contact" aria-labelledby="home-contact-title">
+    <div class="contact-page-orbit contact-page-orbit--one" aria-hidden="true"></div>
+    <div class="contact-page-orbit contact-page-orbit--two" aria-hidden="true"></div>
+    <div class="contact-page-inner">
+        <div class="contact-page-intro">
+            <div class="contact-page-eyebrow"><span></span>LET'S CONNECT<span></span></div>
+            <h2 class="contact-page-title" id="home-contact-title">Have an idea?<br><span>Let's make it happen.</span></h2>
+            <p class="contact-page-lead">For a new website, a development project or a collaboration, choose the channel that works best for you.</p>
+            <div class="contact-page-meta"><span class="contact-meta-dot"></span><span>AVAILABLE FOR PROJECT DISCUSSIONS</span><span class="contact-meta-line"></span><b>PY / 01</b></div>
+        </div>
+        <section class="contact-methods" aria-labelledby="home-contact-methods-title">
+            <div class="contact-methods-heading">
+                <div><span class="section-eyebrow">DIRECT CHANNELS</span><h2 id="home-contact-methods-title">Choose how to <span>reach me.</span></h2></div>
+                <p>Message me directly through your preferred channel.</p>
+            </div>
+            <div class="contact-methods-grid">
+                <a class="contact-method contact-method--whatsapp" href="https://wa.me/989961407884?text=Hello%20Parham%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Message Parham on WhatsApp">
+                    <span class="contact-method-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-whatsapp"></use></svg></span>
+                    <span class="contact-method-copy"><small>MESSAGE</small><strong>WhatsApp</strong><b dir="ltr">+98 996 140 7884</b><em>Start a conversation</em></span>
+                    <svg class="ui-icon contact-method-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+                </a>
+                <a class="contact-method" href="tel:+989961407884" aria-label="Call Parham">
+                    <span class="contact-method-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-phone"></use></svg></span>
+                    <span class="contact-method-copy"><small>PHONE</small><strong>Direct Call</strong><b dir="ltr">+98 996 140 7884</b><em>Call my number</em></span>
+                    <svg class="ui-icon contact-method-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-up-right"></use></svg>
+                </a>
+                <a class="contact-method" href="https://t.me/MAKAVELIOW" target="_blank" rel="noopener noreferrer" aria-label="Message Parham on Telegram">
+                    <span class="contact-method-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-telegram"></use></svg></span>
+                    <span class="contact-method-copy"><small>MESSENGER</small><strong>Telegram</strong><b dir="ltr">@MAKAVELIOW</b><em>Send a Telegram message</em></span>
+                    <svg class="ui-icon contact-method-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+                </a>
+                <a class="contact-method" href="https://instagram.com/iparhamyeganeh" target="_blank" rel="noopener noreferrer" aria-label="Visit Parham on Instagram">
+                    <span class="contact-method-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-instagram"></use></svg></span>
+                    <span class="contact-method-copy"><small>SOCIAL</small><strong>Instagram</strong><b dir="ltr">@iparhamyeganeh</b><em>Visit my profile</em></span>
+                    <svg class="ui-icon contact-method-arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+                </a>
+            </div>
+        </section>
+        <section class="contact-github-card" aria-label="GitHub profile">
+            <div class="contact-github-icon"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-github"></use></svg></div>
+            <div class="contact-github-copy"><small>CODE & OPEN PROJECTS</small><strong>Find me on GitHub</strong><p>Explore my repositories and the work behind selected projects.</p></div>
+            <a href="https://github.com/ParhamYeganeh" target="_blank" rel="noopener noreferrer" class="contact-github-link">View GitHub <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg></a>
+        </section>
+        <div class="home-contact-page-link"><a href="contact.html">View the full contact page <svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-up-right"></use></svg></a></div>
+    </div>
+</section>
+<!-- END HOME CONTACT SECTION -->
+
+    </main>
+    <footer class="site-footer">
+        <div class="site-footer-inner">
+            <a class="site-footer-brand" href="#home" aria-label="Back to Parham Yeganeh home">
+                <span class="site-footer-mark" aria-hidden="true">PY<span>.</span></span>
+                <span><strong>PARHAM YEGANEH</strong><small>FULL-STACK WEB DEVELOPER</small></span>
+            </a>
+            <p class="site-footer-copy">Designing and building responsive digital experiences.</p>
+            <div class="site-footer-links" aria-label="Social profiles">
+                <a href="https://github.com/ParhamYeganeh" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-github"></use></svg></a>
+                <a href="https://instagram.com/iparhamyeganeh" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-instagram"></use></svg></a>
+                <a href="https://t.me/MAKAVELIOW" target="_blank" rel="noopener noreferrer" aria-label="Telegram profile"><svg class="ui-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-telegram"></use></svg></a>
+            </div>
+            <span class="site-footer-copyright">© <span data-current-year></span> PARHAM YEGANEH</span>
+        </div>
+    </footer>
+</body>
+</html>

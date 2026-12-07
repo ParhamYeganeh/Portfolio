@@ -1,0 +1,127 @@
+/* =========================================================
+   RTL LAYOUT — geometry and reading direction only
+   Font tokens are owned by assets/css/fonts-local.css.
+========================================================= */
+html[lang="fa"] { direction: rtl; scroll-padding-top: 112px; }
+html[lang="fa"] body { direction: rtl; text-align: right; }
+html[lang="fa"] [dir="ltr"] { direction: ltr; unicode-bidi: isolate; }
+
+/* Header: the PY mark sits to the right of the Persian name. */
+html[lang="fa"] .header-inner,
+html[lang="fa"] .primary-nav,
+html[lang="fa"] .header-actions { direction: rtl; }
+html[lang="fa"] .brand,
+html[lang="fa"] .site-footer-brand { direction: rtl; flex-direction: row; }
+html[lang="fa"] .brand-mark,
+html[lang="fa"] .site-footer-mark { direction: ltr; unicode-bidi: isolate; flex: 0 0 auto; }
+html[lang="fa"] .brand-content,
+html[lang="fa"] .site-footer-brand > span:last-child { direction: rtl; text-align: right; }
+html[lang="fa"] .language-switcher,
+html[lang="fa"] .language-menu,
+html[lang="fa"] .language-option,
+html[lang="fa"] .nav-link { direction: rtl; }
+html[lang="fa"] .language-menu { right: auto; left: 0; text-align: right; }
+
+/* Hero layout. */
+html[lang="fa"] .hero-container { direction: rtl; }
+html[lang="fa"] .hero-visual { direction: ltr; }
+html[lang="fa"] .hero-actions,
+html[lang="fa"] .tech-list { direction: rtl; }
+html[lang="fa"] .tech-item,
+html[lang="fa"] .visual-py-mark { direction: ltr; unicode-bidi: isolate; }
+html[lang="fa"] .code-card { right: -3%; left: auto; }
+html[lang="fa"] .development-card { right: auto; left: -1%; }
+html[lang="fa"] .floating-card-copy { direction: rtl; text-align: right; }
+
+/* Skills. */
+html[lang="fa"] .skills-grid,
+html[lang="fa"] .skill-category-card,
+html[lang="fa"] .skill-item { direction: rtl; }
+html[lang="fa"] .skill-card-header,
+html[lang="fa"] .skill-card-footer,
+html[lang="fa"] .skills-bottom-line { direction: rtl; }
+html[lang="fa"] .skill-brand-icon,
+html[lang="fa"] .skill-category-index,
+html[lang="fa"] .backend-flow,
+html[lang="fa"] .skills-bottom-line > span:last-child { direction: ltr; unicode-bidi: isolate; }
+html[lang="fa"] .skill-item-arrow { margin-inline-start: auto; margin-inline-end: 0; }
+html[lang="fa"] .backend-flow > .ui-icon { transform: none; }
+
+/* About. */
+html[lang="fa"] .about-pro-container,
+html[lang="fa"] .about-pro-info-card,
+html[lang="fa"] .about-pro-values-list,
+html[lang="fa"] .about-pro-stay-card,
+html[lang="fa"] .about-pro-footer { direction: rtl; }
+html[lang="fa"] .about-pro-visual { direction: ltr; }
+html[lang="fa"] .about-pro-name-card { direction: rtl; }
+html[lang="fa"] .about-pro-name-card > strong,
+html[lang="fa"] .about-pro-name-card > span { direction: rtl; text-align: right; }
+html[lang="fa"] .about-pro-watermark { direction: ltr; unicode-bidi: isolate; }
+
+/* Project cards and detail pages. */
+html[lang="fa"] .featured-projects-container,
+html[lang="fa"] .featured-projects-heading,
+html[lang="fa"] .project-card__body,
+html[lang="fa"] .project-card__topline,
+html[lang="fa"] .project-card__actions,
+html[lang="fa"] .projects-page,
+html[lang="fa"] .projects-hero,
+html[lang="fa"] .projects-list-section,
+html[lang="fa"] .projects-list-heading,
+html[lang="fa"] .projects-bottom-cta,
+html[lang="fa"] .project-detail-page,
+html[lang="fa"] .project-detail-container,
+html[lang="fa"] .case-hero,
+html[lang="fa"] .case-hero__content,
+html[lang="fa"] .case-section,
+html[lang="fa"] .case-section__heading,
+html[lang="fa"] .case-overview__grid,
+html[lang="fa"] .case-features,
+html[lang="fa"] .case-tech-panel,
+html[lang="fa"] .case-next-projects { direction: rtl; text-align: right; }
+html[lang="fa"] .projects-hero__eyebrow,
+html[lang="fa"] .projects-hero__stats,
+html[lang="fa"] .project-filters,
+html[lang="fa"] .case-breadcrumb,
+html[lang="fa"] .case-meta,
+html[lang="fa"] .case-hero__actions,
+html[lang="fa"] .case-gallery { direction: rtl; }
+html[lang="fa"] .project-filters { justify-content: flex-start; }
+html[lang="fa"] .project-card__status,
+html[lang="fa"] .project-card__tags,
+html[lang="fa"] .project-link { direction: rtl; }
+html[lang="fa"] .project-card__image-label { right: 14px; left: auto; }
+html[lang="fa"] .featured-projects-bottom,
+html[lang="fa"] .case-note,
+html[lang="fa"] .project-not-found { direction: rtl; }
+html[lang="fa"] .featured-projects-bottom a .ui-icon,
+html[lang="fa"] .project-link .ui-icon,
+html[lang="fa"] .case-breadcrumb > .ui-icon,
+html[lang="fa"] .case-next-projects .ui-icon,
+html[lang="fa"] .case-note > .ui-icon { transform: scaleX(-1); }
+html[lang="fa"] .case-note > .ui-icon { margin-inline-end: 0; margin-inline-start: 10px; }
+
+/* Contact pages and footer. */
+html[lang="fa"] .contact-page,
+html[lang="fa"] .home-contact-section { direction: rtl; }
+html[lang="fa"] .contact-method,
+html[lang="fa"] .contact-github-card,
+html[lang="fa"] .contact-github-link,
+html[lang="fa"] .contact-page-meta,
+html[lang="fa"] .contact-page-eyebrow,
+html[lang="fa"] .contact-methods-heading { direction: rtl; }
+html[lang="fa"] .contact-method-arrow { margin-inline-start: auto; }
+html[lang="fa"] .contact-method-arrow,
+html[lang="fa"] .contact-github-link .ui-icon,
+html[lang="fa"] .home-contact-page-link .ui-icon { transform: scaleX(-1); }
+html[lang="fa"] .site-footer-inner { direction: rtl; }
+html[lang="fa"] .site-footer-copyright { direction: rtl; }
+
+@media (max-width: 760px) {
+    html[lang="fa"] .primary-nav { right: 0; left: 0; }
+    html[lang="fa"] .nav-link { justify-content: flex-start; }
+}
+@media (max-width: 520px) {
+    html[lang="fa"] .project-card__actions { flex-direction: row; }
+}
